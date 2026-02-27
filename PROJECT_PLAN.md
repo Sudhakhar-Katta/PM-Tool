@@ -75,7 +75,7 @@ OpsCopilot is a modern, multi-tenant B2B SaaS web application that provides PM/o
 - **Backend**: Next.js server actions + API routes
 - **Database**: PostgreSQL with Prisma ORM
 - **Auth**: NextAuth (Credentials + Google OAuth)
-- **AI**: OpenAI API (server-side)
+- **AI**: Ollama API (server-side)
 - **Charts**: Recharts
 - **Hosting**: Vercel + Neon/Supabase PostgreSQL
 
